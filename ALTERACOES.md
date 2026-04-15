@@ -1,0 +1,8 @@
+- Classe gerente sem extends para funcionário
+- Construtor gerente herdando atributos de funcionário e definindo bônus extra
+- Alteração da variável bônus para bônus extra no método calcular bônus da classe gerente
+- Alteração da tipagem da variável nome para string na classe funcionário
+- Remoção das aspas da variável no calcular bônus da classe funcionário
+- Conserto do objeto da func2 na main
+- Remoção das aspas da variável bônus extra
+- Mudança do cálculo de bônus de multiplicação para divisão
